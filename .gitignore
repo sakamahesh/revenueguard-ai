@@ -7,4 +7,6 @@ node_modules/
 campaign_state.json
 voiceover_clips/
 voiceover_clips.zip
+demo_output/
 *.zip
+*.mp4
