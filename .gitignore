@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.DS_Store
+campaign_state.json
+voiceover_clips/
+voiceover_clips.zip
+*.zip
